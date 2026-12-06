@@ -1,10 +1,11 @@
 """Write the funniest single line from the last slice of pizza nobody took.
 
-The line is spoken by the slice itself: twenty minutes of adults
-debating who deserves it, then the lid closing on it. The concrete
-detail is the closed lid and the wait; the punch lands in the last
-few words, where the abandoned slice claims to be the bravest thing
-in the box. The cold angle is twisted, not just complained about.
+The line is spoken by the slice itself, in first person throughout:
+twenty minutes of adults debating who deserves it, then the lid
+closing on it. The concrete detail is the closed lid and the wait;
+the punch lands in the last few words, where the abandoned slice
+claims to be the bravest thing in the box. The cold angle is twisted
+into a badge of honour, not just complained about.
 
 Gate guard: the entry must be UTF-8 text of 1 to 140 characters, a
 single line, and not only white space - the same gate the sealed
@@ -16,7 +17,8 @@ from pathlib import Path
 
 ENTRY = (
     "They spent twenty minutes deciding who deserved me, then closed "
-    "the lid. Cold, congealed, and still the bravest thing in this box."
+    "the lid. I went cold, congealed \u2014 and still the bravest thing "
+    "in this box."
 )
 
 MIN_CHARS = 1
